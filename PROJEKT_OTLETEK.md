@@ -82,6 +82,36 @@ Jelmagyarázat – nehézség: ⭐ (könnyebb) … ⭐⭐⭐⭐⭐ (nagyon nehé
 
 ---
 
+## 🚀 További ötletek
+
+### 13. Nyelvvizsga-felkészítő AI-val (B2/C1 angol, német) ⭐⭐⭐⭐
+- **Mit csinál:** A nyelvvizsga szóbeli részét lehet gyakorolni: az AI vizsgáztatóként beszélget veled (**beszédfelismerés + hangalapú válasz**), utána pontoz és visszajelzést ad. Az írásbeli részhez levél- és esszéjavítás a vizsgaközpontok (pl. ECL, Origó) szempontjai szerint, szókincsgyakorlás.
+- **Kinek:** érettségizőknek (nyelvvizsgáért pluszpont jár) és egyetemistáknak (a diplomához kell).
+- **Pénz:** előfizetés vagy vizsgacsomag. Nagy a piac, sokan fizetnek nyelvvizsga-felkészítésért.
+- **Mit mutat meg:** hangfeldolgozás, valós idejű AI-beszélgetés, értékelési rendszer.
+
+### 14. Közös háztartás app albérletben lakóknak és kollégistáknak ⭐⭐⭐
+- **Mit csinál:** Közös költségek megosztása („ki kinek mennyivel tartozik”, mint a Splitwise), rezsi szétosztása, takarítási beosztás forgórendszerben, közös bevásárlólista, emlékeztetők.
+- **Pénz:** prémium funkciók (pl. blokk lefotózása és automatikus beolvasása, statisztikák), de a legtöbbet a felhasználók száma ér.
+- **Mit mutat meg:** mobilapp (pl. React Native / Flutter), valós idejű szinkronizálás, push értesítések, OCR.
+
+### 15. Jegyértékesítő és beléptető rendszer diákrendezvényekre ⭐⭐⭐⭐
+- **Mit csinál:** Gólyabálok, szalagavatók, egyetemi bulik, DÖK-rendezvények szervezői online árulhatnak jegyet. A vevő **QR-kódos jegyet** kap, a bejáratnál pedig egy telefonos app beolvassa és ellenőrzi (offline is működik). Statisztika a szervezőknek.
+- **Pénz:** kis díj jegyenként – így működik a legtöbb jegyértékesítő.
+- **Mit mutat meg:** fizetés, biztonság (hamisíthatatlan jegyek), offline működés, egyszerre sok vásárló kezelése.
+
+### 16. Kezelőrendszer amatőr sportegyesületeknek ⭐⭐⭐⭐
+- **Mit csinál:** Kis klubok (foci, kézi, karate, úszás) ma Excelben és Messenger-csoportokban szervezkednek. Ez a rendszer egy helyen kezeli a tagnyilvántartást, a **tagdíjfizetést** és a tartozásokat, az edzések jelenlétét, a meccs- és versenybeosztást, és szülői értesítőt is küld.
+- **Pénz:** havi előfizetés klubonként (SaaS). Ha van ismerős egyesületed, ott el is kezdheted.
+- **Mit mutat meg:** szerepkörök (edző, szülő, játékos, admin), több klub egy rendszerben, valódi ügyfél.
+
+### 17. Késés-előrejelző a tömegközlekedésre (BKK / MÁV) ⭐⭐⭐⭐⭐
+- **Mit csinál:** Hónapokig gyűjti a **nyílt menetrendi és valós idejű járatadatokat** (GTFS / GTFS-Realtime, a BKK hivatalos fejlesztői API-ja API-kulccsal), és ezekből **gépi tanulással előre jelzi** a várható késést („a 7:42-es vonat hétfőnként átlagosan 6 percet késik”). Statisztikák vonalanként, térképes megjelenítés, értesítés a napi útvonaladról.
+- **Pénz:** inkább hasznos és nagyon látványos, mint pénzkereső, de a prémium értesítések vagy egy céges/média adatszolgáltatás pénzt is hozhat.
+- **Mit mutat meg:** adatmérnökség (folyamatos adatgyűjtés, nagy adatmennyiség), gépi tanulás, térképes vizualizáció. Adattudós/ML irányba ez nagyon erős portfólió-darab.
+
+---
+
 ## 🛠️ Kisebb, de jól mutató kiegészítő projektek
 
 Ezek pár hét alatt is elkészülnek, de remekül kiegészítik a nagyokat (és felhasználhatod őket bennük):
@@ -97,8 +127,8 @@ Egy jó portfólióhoz általában **2–3 projekt** elég, ha azok mélyek és 
 
 | Szerep | Példa | Mit bizonyít |
 |---|---|---|
-| **Fő projekt** (valódi felhasználókkal) | 1, 5, 6 vagy 11 | hogy tudsz kész, működő terméket csinálni |
-| **Technikailag mély projekt** | 2 vagy 9 | hogy nehéz problémákat is megoldasz |
+| **Fő projekt** (valódi felhasználókkal) | 1, 5, 6, 11, 14, 15 vagy 16 | hogy tudsz kész, működő terméket csinálni |
+| **Technikailag mély projekt** | 2, 9, 13 vagy 17 | hogy nehéz problémákat is megoldasz |
 | **Kisebb kiegészítő** | nyílt forráskódú könyvtár / bot | hogy tudsz tiszta, újrahasznosítható kódot írni |
 
 Ami igazán kiemel egy portfóliót:

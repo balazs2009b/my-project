@@ -16,6 +16,30 @@
       "created_at": "2026-12-18T17:01:20.551Z",
       "sender": "ios",
       "is_cancelled": false
+    },
+    {
+      "id": "4d2145e7-4551-4a78-a776-f6b18f11e0a7",
+      "role": "agent",
+      "content": "Összegyűjtöttem 12 nagyobb és néhány kisebb projektötletet a [PROJEKT_OTLETEK.md](https://github.com/balazs2009b/my-project/blob/main/PROJEKT_OTLETEK.md) fájlba. Ez is bekerült a repóba. Mindegyiknél leírtam, mit csinál, kinek jó, hogyan lehet vele pénzt keresni, mennyire nehéz, és mit mutat meg rólad a portfólióban.\n\n**Szerintem ezek a legerősebbek:**\n- **Érettségi feladatbank:** a régi érettségi feladatokat témakörök szerint lehet gyakorolni, statisztikával és AI-magyarázatokkal.\n- **Gyakorló oldal az emelt informatika érettségi programozási feladataihoz:** olyan, mint a LeetCode. A beküldött kódot a rendszer automatikusan lefuttatja és ellenőrzi. Technikailag ez mutatna a legjobban.\n- **Felvételi pontszámító és továbbtanulási tervező:** visszafelé is számol, például „hány % kell ahhoz, hogy bejussak erre a szakra?”.\n- **Egyetemi tanulmánytervező:** behúzza a Neptun-órarendet, és számolja a krediteket, az átlagot és a korrigált kreditindexet.\n- **Időpontfoglaló rendszer kisvállalkozásoknak:** a legegyértelműbb módja annak, hogy pénzt keress vele, havi előfizetéssel.\n- **Iskolai büfé előrendelő app:** kicsi ötlet, de valódi felhasználói lennének, és ez egy portfólióban sokat ér.\n\nEgy jó portfólióhoz általában **2–3 alapos, egymástól különböző projekt** elég: egy kész termék valódi felhasználókkal, egy technikailag nehéz projekt és egy kisebb kiegészítő.\n\nHogy tovább tudjak segíteni, pár kérdés:\n1. Milyen programozási nyelveket vagy technológiákat ismersz már, vagy mit szeretnél megtanulni?\n2. Mire kell a portfólió: álláskereséshez, gyakornoki helyhez, egyetemi jelentkezéshez vagy saját vállalkozáshoz?\n3. Van olyan ötlet a listán, ami megtetszett? Ha igen, elkészíthetem hozzá a részletes tervet (funkciók, technológiák, mérföldkövek), és el is kezdhetjük a fejlesztést.",
+      "status": "completed",
+      "model": "claude-opus-5-5-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "36475486-4fd4-40c5-b7a4-97b483c861aa",
+      "created_at": "2026-12-18T17:02:40.714Z",
+      "sender": "macOS",
+      "is_cancelled": false
+    },
+    {
+      "id": "00dc267b-8685-4a21-b0a5-3c3101a15e04",
+      "role": "user",
+      "content": "más ötletrk??? mondjuk még 5 db??",
+      "status": "pending",
+      "model": "claude-opus-5-5-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-18T17:08:48.796Z",
+      "sender": "ios",
+      "is_cancelled": false
     }
   ]
 }
